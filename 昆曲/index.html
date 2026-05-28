@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆曲 - 人类非物质文化遗产</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* 临时强制轮播图高度，防止空白 */
+        .carousel-item img {
+            height: 450px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 导航栏 -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html"><i class="bi bi-music-note-beamed"></i> 昆曲非遗网</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="index.html">首页</a></li>
+                <li class="nav-item"><a class="nav-link" href="pages/about.html">昆曲介绍</a></li>
+                <li class="nav-item"><a class="nav-link" href="pages/plays.html">经典剧目</a></li>
+                <li class="nav-item"><a class="nav-link" href="pages/inheritor.html">非遗传承人</a></li>
+                <li class="nav-item"><a class="nav-link" href="pages/news.html">资讯动态</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- 轮播图（已修复：3秒自动播放、必显示） -->
+<div id="kunquCarousel" class="carousel slide" 
+     data-bs-ride="carousel" 
+     data-bs-interval="3000" 
+     data-bs-pause="hover"
+     style="margin-top:56px;">
+     
+    <!-- 指示器 -->
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#kunquCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#kunquCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#kunquCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <!-- 轮播内容 -->
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="assets/images/kunqu1.jpg" class="d-block w-100" alt="昆曲1">
+            <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-3 rounded">
+                <h2>百戏之祖 · 昆曲</h2>
+                <p>2001年联合国人类非物质文化遗产</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="assets/images/kunqu2.jpg" class="d-block w-100" alt="昆曲2">
+            <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-3 rounded">
+                <h2>婉转悠扬 · 东方美学</h2>
+                <p>融诗、乐、歌、舞、戏于一体</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="assets/images/kunqu3.jpg" class="d-block w-100" alt="昆曲3">
+            <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-3 rounded">
+                <h2>薪火相传 · 生生不息</h2>
+                <p>非遗传承，守护传统文化</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 左右箭头 -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#kunquCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#kunquCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<!-- 昆曲视频区域 -->
+<section class="py-5">
+    <div class="container text-center">
+        <h2>昆曲精彩片段</h2>
+        <p class="text-muted">点击播放感受昆曲魅力</p>
+        <video class="w-100 rounded shadow mt-3" controls>
+            <source src="assets/videos/kunqu.mp4" type="video/mp4">
+            您的浏览器不支持视频播放，请升级浏览器。
+        </video>
+    </div>
+</section>
+
+<!-- 核心介绍板块 -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row text-center mb-4">
+            <div class="col-12"><h2>昆曲 · 文化瑰宝</h2></div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body text-center">
+                        <i class="bi bi-book-half text-primary fs-1 mb-3"></i>
+                        <h5>历史渊源</h5>
+                        <p>昆曲发源于江苏昆山，被誉为百戏之祖。</p>
+                        <a href="pages/about.html" class="btn btn-outline-primary">了解更多</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body text-center">
+                        <i class="bi bi-music-player text-primary fs-1 mb-3"></i>
+                        <h5>艺术特色</h5>
+                        <p>唱腔婉转、辞藻典雅、表演细腻。</p>
+                        <a href="pages/about.html#feature" class="btn btn-outline-primary">了解更多</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body text-center">
+                        <i class="bi bi-ticket-detailed text-primary fs-1 mb-3"></i>
+                        <h5>经典剧目</h5>
+                        <p>《牡丹亭》《长生殿》《桃花扇》传世经典。</p>
+                        <a href="pages/plays.html" class="btn btn-outline-primary">查看剧目</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 资讯板块 -->
+<section class="py-5">
+    <div class="container">
+        <h2>非遗资讯</h2><hr>
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="card h-100 shadow">
+                    <img src="assets/images/news1.jpg" class="card-img-top" alt="昆曲巡演">
+                    <div class="card-body">
+                        <h6>昆曲全国巡演启动</h6>
+                        <a href="pages/news.html#news1" class="btn btn-sm btn-primary">查看详情</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100 shadow">
+                    <img src="assets/images/news2.jpg" class="card-img-top" alt="非遗进校园">
+                    <div class="card-body">
+                        <h6>昆曲非遗进校园</h6>
+                        <a href="pages/news.html#news2" class="btn btn-sm btn-primary">查看详情</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100 shadow">
+                    <img src="assets/images/news3.jpg" class="card-img-top" alt="传承人专访">
+                    <div class="card-body">
+                        <h6>传承人专访</h6>
+                        <a href="pages/news.html#news3" class="btn btn-sm btn-primary">查看详情</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card h-100 shadow">
+                    <img src="assets/images/news4.jpg" class="card-img-top" alt="数字昆曲">
+                    <div class="card-body">
+                        <h6>数字昆曲上线</h6>
+                        <a href="pages/news.html#news4" class="btn btn-sm btn-primary">查看详情</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 页脚 -->
+<footer class="bg-dark text-white py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <p>&copy; 2025 昆曲非遗网 版权所有</p>
+            </div>
+<div class="col-md-4">
+<p>小组成员：喻晏多（组长） 易健强 骆西泽 程先秷</p>
+</div>
+            <div class="col-md-4 text-md-end">
+                <p>非遗文化传承与保护</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap 5 JS（必须是 bundle，包含轮播） -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+
+<!-- 强制初始化轮播（防止不自动播放） -->
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+    const myCarousel = document.getElementById('kunquCarousel');
+    const carousel = new bootstrap.Carousel(myCarousel, {
+        interval: 3000,
+        ride: 'carousel',
+        pause: 'hover'
+    });
+});
+</script>
+
+</body>
+</html>
